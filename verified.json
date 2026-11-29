@@ -1,5 +1,5 @@
 {
-  "total": 1824,
+  "total": 1825,
   "list": {
     "https://whatsapp.com/channel/0029Vb8KMS32phHVPVQEXu1c/129": {
       "count": 4,
@@ -7394,10 +7394,10 @@
       "last_time": 1795958162382
     },
     "https://whatsapp.com/channel/0029Vb9On5q5a23zyJRQyw05/181": {
-      "count": 2,
-      "total_reacts": 12,
+      "count": 3,
+      "total_reacts": 18,
       "last_emoji": "👍,❤️,🔥",
-      "last_time": 1795960696917
+      "last_time": 1795960715552
     }
   }
 }
