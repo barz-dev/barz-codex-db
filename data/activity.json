@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "log_mx17zgpaj",
+      "ts": 1795919305294,
+      "actor": "amorelyoraa",
+      "action": "register",
+      "detail": "akun baru dibuat",
+      "kind": "ok",
+      "category": "auth"
+    },
+    {
       "id": "log_mx0npq6sh",
       "ts": 1795885258708,
       "actor": "fadhil",
@@ -4485,15 +4494,6 @@
     {
       "id": "log_mwg2tlfgd",
       "ts": 1794640843708,
-      "actor": "admin",
-      "action": "edit plugin",
-      "detail": "",
-      "kind": "info",
-      "category": "plugin"
-    },
-    {
-      "id": "log_mwg2tlf07",
-      "ts": 1794640843692,
       "actor": "admin",
       "action": "edit plugin",
       "detail": "",
