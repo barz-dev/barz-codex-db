@@ -390,5 +390,11 @@
     "role": "user",
     "createdAt": 1795920846252,
     "signupIp": "113.192.48.135"
+  },
+  "kael": {
+    "hash": "$2a$10$7YN4VnvzepOlINao2j/eEuG520G9kHCVBX9LNAQeyyyViIGb5a6Te",
+    "role": "user",
+    "createdAt": 1795944014300,
+    "signupIp": "2402:8780:106d:2eee:f1b8:8ec1:262:4ae"
   }
 }
