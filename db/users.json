@@ -378,5 +378,11 @@
     "role": "user",
     "createdAt": 1795885258707,
     "signupIp": "2404:c0:b603:45ab:f5a4:a6a:266b:31b4"
+  },
+  "amorelyoraa": {
+    "hash": "$2a$10$FJ48P/htgWXW7ZN8LtE0WOJVDdCBjBeOhSWVcI7JxJ2gOA5Yys3ei",
+    "role": "user",
+    "createdAt": 1795919305292,
+    "signupIp": "2402:8780:1073:c4af:6398:9005:5366:2552"
   }
 }
