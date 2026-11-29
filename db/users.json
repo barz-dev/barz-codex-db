@@ -384,5 +384,11 @@
     "role": "user",
     "createdAt": 1795919305292,
     "signupIp": "2402:8780:1073:c4af:6398:9005:5366:2552"
+  },
+  "lati": {
+    "hash": "$2a$10$GHFp6xefLEZtOQvZL6QM4.tq1J3.7ARoRAr5YhSKDXZWnISSvjfOC",
+    "role": "user",
+    "createdAt": 1795920846252,
+    "signupIp": "113.192.48.135"
   }
 }
