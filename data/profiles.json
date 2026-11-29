@@ -3334,10 +3334,12 @@
   },
   "amorelyoraa": {
     "username": "amorelyoraa",
-    "owners": [],
+    "owners": [
+      "62859171436612"
+    ],
     "ownerName": "barz.web.id",
     "botNumber": "",
-    "botName": "barz-dev",
+    "botName": "bot v1",
     "prefix": "",
     "packname": "",
     "author": "",
