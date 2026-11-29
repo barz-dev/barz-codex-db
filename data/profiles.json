@@ -3386,7 +3386,9 @@
   },
   "lati": {
     "username": "lati",
-    "owners": [],
+    "owners": [
+      "82326061478"
+    ],
     "ownerName": "barz.web.id",
     "botNumber": "",
     "botName": "barz-dev",
@@ -3425,6 +3427,13 @@
     "byeImage": "",
     "defAntilink": false,
     "defDetect": false,
-    "botSlots": []
+    "botSlots": [
+      {
+        "number": "82326061478",
+        "connectedOnce": false,
+        "createdAt": 1795920953193,
+        "label": "Bot 1"
+      }
+    ]
   }
 }
