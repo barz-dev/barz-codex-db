@@ -3375,6 +3375,13 @@
     "byeImage": "",
     "defAntilink": false,
     "defDetect": false,
-    "botSlots": []
+    "botSlots": [
+      {
+        "number": "6283179359491",
+        "connectedOnce": false,
+        "createdAt": 1795919371324,
+        "label": "Bot 1"
+      }
+    ]
   }
 }
