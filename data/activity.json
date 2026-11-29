@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "log_mx18whppq",
+      "ts": 1795920846253,
+      "actor": "lati",
+      "action": "register",
+      "detail": "akun baru dibuat",
+      "kind": "ok",
+      "category": "auth"
+    },
+    {
       "id": "log_mx17zgpaj",
       "ts": 1795919305294,
       "actor": "amorelyoraa",
@@ -4490,15 +4499,6 @@
       "detail": "",
       "kind": "ok",
       "category": "site"
-    },
-    {
-      "id": "log_mwg2tlfgd",
-      "ts": 1794640843708,
-      "actor": "admin",
-      "action": "edit plugin",
-      "detail": "",
-      "kind": "info",
-      "category": "plugin"
     }
   ]
 }
