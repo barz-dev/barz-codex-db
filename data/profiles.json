@@ -3296,7 +3296,7 @@
     "planStarted": 0,
     "respUsed": 0,
     "usedPlans": {},
-    "connectedOnce": true,
+    "connectedOnce": false,
     "banned": false,
     "usage": {
       "day": "2026-11-29",
@@ -3326,7 +3326,7 @@
     "botSlots": [
       {
         "number": "62881027075574",
-        "connectedOnce": true,
+        "connectedOnce": false,
         "createdAt": 1795885298989,
         "label": "Bot 1"
       }
